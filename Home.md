@@ -30,7 +30,10 @@ cd ./api
 
 python ./main.py
 ```
+Great! Now the websocket is running on `ws://localhost:6969`
 
-## View the Local Client
+## View the Local Client through browser
 You can visit [the offical local client](https://twango-dev.github.io/probr/index.local.html)
-Great! Now the websocket is running on `ws://localhost:6969`. You can launch the local client, which path is `./docs/index.local.html`
+
+## View the Local Client through local files
+You can launch the local client, which path is `./docs/index.local.html`
