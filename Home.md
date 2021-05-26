@@ -23,7 +23,11 @@ The web client is hosted by Github pages! Just visit [the official site](https:/
 > Note: This is not available as I have not setup the GCE yet.
 
 ## Local Server Setup
-Download and extract the latest release. You'll need to know where you installed this
+Download and extract the latest release. 
+For Windows Users, simply download `windows.zip` and run `main.exe` to run the websocket servers. You can skip the steps below.
+
+Other OS:
+Note that you'll need to know where you downloaded the release
 
 ### Install Python
 Local setup is complicated. We recommend that you have Python `3.8.5+` installed. Check out the [python installation guide](https://www.ics.uci.edu/~pattis/common/handouts/pythoneclipsejava/python.html)
